@@ -8,4 +8,4 @@ Forked from kasuie/remio-home
 
 此致向二位大佬敬礼！！！
 
-[XFJの主页](https://minecraftxfj.top)
+[夜桜侵雪の主页](https://sakurasnow.cn)
